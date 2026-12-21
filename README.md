@@ -88,3 +88,7 @@ docs/
   harness-audit-checklist.md  pre-submission harness checks
   new-programme-onboarding.md how a new benchmark line was stood up
 ```
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
